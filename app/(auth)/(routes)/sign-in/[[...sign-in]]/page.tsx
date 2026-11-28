@@ -1,5 +1,11 @@
 import { SignIn } from "@clerk/nextjs";
 
+import WelcomeSplash from "@/components/welcome-splash";
+
 export default function SignInPage() {
-  return <SignIn />;
+  return (
+    <WelcomeSplash>
+      <SignIn />
+    </WelcomeSplash>
+  );
 }
